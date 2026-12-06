@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-06
+
+PrivAiTe's five presets were run again on 0.8.5 (`onnx`, `light`, `max`,
+`minilm`, `ultrafast`), on the same documents and requests.
+
+- `onnx`, `max`, `minilm` and `ultrafast` return the same spans as the earlier
+  runs on every document, and leak the same values on every request.
+- `light` changes on 28 documents and 12 requests. Against a run of 0.8.3 in the
+  same environment, 0.8.5 itself accounts for 16 documents: wrong URL matches
+  that stop inside a word are no longer returned (`approach.Th`), and one of
+  them covered a name by accident. The rest comes from 0.8.1 to 0.8.3 and from
+  newer dependencies.
+- The latencies of these five rows are from this session (presidio-analyzer
+  2.2.366, spaCy 3.8.18, onnxruntime 1.32.0, macOS 27.2.1); the other systems
+  were timed in October. 0.8.3 timed in this session gives the same latency as
+  0.8.5, so the drop is not a code change: do not read it as a gain over the
+  rows that were not timed again.
+
 ## 2026-10-23
 
 The suite is rebuilt as one benchmark (`pbench/`) that scores every system on the

@@ -24,16 +24,16 @@ class System:
 
 
 SYSTEMS = [
-    System("privaite_onnx", "PrivAiTe 0.7.2 (onnx, default)", "privaite", "integration", True, True,
+    System("privaite_onnx", "PrivAiTe 0.8.5 (onnx, default)", "privaite", "integration", True, True,
            "https://github.com/crp4222/PrivAiTe"),
-    System("privaite_light", "PrivAiTe 0.7.2 (light)", "privaite", "integration", True, True,
+    System("privaite_light", "PrivAiTe 0.8.5 (light)", "privaite", "integration", True, True,
            "https://github.com/crp4222/PrivAiTe"),
-    System("privaite_max", "PrivAiTe 0.7.2 (max)", "privaite", "integration", True, True,
+    System("privaite_max", "PrivAiTe 0.8.5 (max)", "privaite", "integration", True, True,
            "https://github.com/crp4222/PrivAiTe"),
-    System("privaite_minilm", "PrivAiTe 0.8.0 (minilm, opt-in)", "privaite_minilm", "integration", True, True,
+    System("privaite_minilm", "PrivAiTe 0.8.5 (minilm, opt-in)", "privaite_minilm", "integration", True, True,
            "https://github.com/crp4222/PrivAiTe",
            "PrivAiTe's own model in place of the Privacy Filter"),
-    System("privaite_ultrafast", "PrivAiTe 0.8.0 (ultrafast, opt-in)", "privaite_minilm", "integration", True, True,
+    System("privaite_ultrafast", "PrivAiTe 0.8.5 (ultrafast, opt-in)", "privaite_minilm", "integration", True, True,
            "https://github.com/crp4222/PrivAiTe",
            "PrivAiTe's own model on the Apple Neural Engine, Presidio without spaCy"),
     System("litellm_presidio", "LiteLLM 1.104 Presidio guardrail", "litellm", "integration", False, True,

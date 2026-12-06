@@ -1,4 +1,4 @@
-"""PrivAiTe 0.8.0, opt-in `minilm` preset: Presidio and PrivAiTe's recognizers as
+"""PrivAiTe, opt-in `minilm` preset: Presidio and PrivAiTe's recognizers as
 under the onnx preset, with PrivAiTe's own model (crp4222/privaite-pii-minilm,
 ONNX fp32 on CPU) in place of openai/privacy-filter. Same configuration changes
 as the other PrivAiTe rows (see _privaite.py). The model trained on the train

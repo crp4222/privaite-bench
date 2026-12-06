@@ -1,22 +1,21 @@
 {
  "system": "privaite_light",
- "title": "PrivAiTe 0.7.2 (light)",
- "started": "2026-10-23T13:02:22+00:00",
+ "title": "PrivAiTe 0.8.5 (light)",
+ "started": "2026-12-06T20:38:50+00:00",
  "machine": {
-  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
   "cpu": "Apple M1 Pro",
   "memory_gb": 16,
   "python": "3.12.12"
  },
- "jobs": 1,
  "versions": {
-  "privaite": "0.7.2",
-  "presidio-analyzer": "2.2.364",
-  "onnxruntime": "1.31.0",
-  "spacy": "3.8.16",
-  "transformers": "5.16.1",
-  "gliner": "0.2.29",
-  "torch": "2.14.1"
+  "privaite": "0.8.5",
+  "presidio-analyzer": "2.2.366",
+  "onnxruntime": "1.32.0",
+  "spacy": "3.8.18",
+  "transformers": "5.22.2",
+  "gliner": "0.2.30",
+  "torch": "2.15.0"
  },
  "preset": "light",
  "onnx_model": null,

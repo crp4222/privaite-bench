@@ -1,5 +1,5 @@
 # PrivAiTe as released on PyPI (the onnx default, light, and max presets).
-privaite[gliner]==0.7.2
+privaite[gliner]==0.8.5
 litellm==1.104.2
 en_core_web_lg @ https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl
 fr_core_news_md @ https://github.com/explosion/spacy-models/releases/download/fr_core_news_md-3.8.0/fr_core_news_md-3.8.0-py3-none-any.whl
